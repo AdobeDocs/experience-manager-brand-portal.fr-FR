@@ -123,7 +123,7 @@ Brand Portal 2021.10.0 est une version interne qui comprend des correctifs pour
 Brand Portal 2021.08.0 est une nouvelle version interne qui présente les profils Entreprise pour les clients Grands comptes et Équipes afin de permettre aux organisations de mieux contrôler leurs ressources. Les personnes disposent désormais de droits spécifiques à une organisation pour les nouvelles organisations et les organisations migrées. Lors de la migration, tous les comptes Adobe ID existants sont migrés vers les Business ID.
 
 * Des Business ID pour toutes les organisations nouvelles et existantes une fois migrées.
-* Les Business ID ne nécessitent aucune configuration spécifique, comme la demande d’un domaine ou la configuration d’une connexion unique.
+* Les Business ID ne nécessitent aucune configuration spécifique, comme la revendication d’un domaine ou la configuration d’une connexion unique.
 * Vous pouvez ajouter des utilisateurs et des utilisatrices avec n’importe quelle adresse e-mail, y compris les domaines de messagerie publics tels que gmail.com ou outlook.com.
 
 **Impact sur les utilisateurs de Brand Portal**
@@ -742,8 +742,8 @@ Les configurations ci-dessus sont disponibles dans les paramètres d’accès et
 
 ## Améliorations de la recherche
 
-Les administrateurs et administratrices peuvent rendre les prédicats de propriétés non sensibles à la casse en utilisant le prédicat de propriété mis à jour qui dispose d’une case à cocher pour l’option Ignorer la casse. Cette option est disponible pour les prédicats de propriété et les prédicats de propriété à plusieurs valeurs.\
-Toutefois, la recherche non sensible à la casse est comparativement plus lente que la recherche par défaut de prédicat de propriété. La multiplication de prédicats non sensibles à la casse dans le filtre de recherche peut ralentir la recherche. Adobe vous recommande d’utiliser judicieusement la recherche non sensible à la casse.
+Les administrateurs et administratrices peuvent faire en sorte que les prédicats de propriétés respectent la casse en utilisant le prédicat de propriété mis à jour qui dispose d’une case à cocher pour l’option Ignorer la casse. Cette option est disponible pour les prédicats de propriété et les prédicats de propriété à plusieurs valeurs.\
+Toutefois, la recherche sans respect de la casse est comparativement plus lente que la recherche par défaut de prédicat de propriété. Si le filtre de recherche contient trop de prédicats qui ne respectent pas la casse, la recherche peut être ralentie. Adobe vous recommande d’utiliser judicieusement la recherche sans respect de la casse.
 
 ## Changements dans la version 6.4.1 {#what-changed-in-2}
 
@@ -806,12 +806,12 @@ Brand Portal 6.4.1 est une version de mise à niveau de la plateforme. Elle in
 
 ### Amélioration des fonctionnalités de création de rapports
 
-**Introduction du rapport Partage de liens**
+**Introduction Du Rapport Partage De Liens**
 Introduction d’un nouveau rapport afin de fournir des informations sur les liens partagés. Le rapport Partage de liens répertorie toutes les URL vers les ressources partagées avec des utilisateurs et utilisatrices internes et externes. Il fournit des rapports pour les utilisateurs et utilisatrices de l’ensemble de l’organisation sur la période spécifiée. Il indique également quand le lien a été partagé, par qui et quand il expire.
 
 ![](assets/navigatereport.png)
 
-**Modification du point d’entrée pour accéder au rapport d’utilisation**
+**Modification du point d&#39;entrée pour accéder au rapport d&#39;utilisation**
 Le rapport d’utilisation est désormais consolidé avec d’autres rapports et peut désormais être affiché à partir de la console Rapports de ressources. Pour accéder à la console Rapports de ressources, naviguez jusqu’à **Créer/Gérer des rapports** dans le panneau des outils d’administration.
 
 ![](assets/accessassetreport.png)
