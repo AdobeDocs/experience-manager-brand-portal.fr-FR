@@ -58,15 +58,15 @@ Pour rechercher des ressources sur Brand Portal :
    >[!NOTE]
    >
    >* Pour que des suggestions de recherche s’affichent, au moins 3 caractères sont requis dans Omnisearch.
-   >* Lorsque vous recherchez des `mountain biking`, Omnisearch renvoie toutes les ressources des résultats de la recherche qui contiennent des `mountain` et des `biking` dans les champs de métadonnées (par exemple, `mountain` dans le champ `Title` et `biking` dans le champ `Description`). Les deux termes doivent être disponibles dans les champs de métadonnées pour s’afficher dans les résultats de la recherche. Cependant, Omnisearch renvoie la ressource dans les résultats de la recherche même si un seul des deux termes est disponible dans le champ de métadonnées Balises intelligentes. Supposons, par exemple, qu’une ressource ait `mountain` comme balise active, mais qu’elle manque de `biking` dans tout autre champ de métadonnées. Ensuite, vous recherchez `mountain biking`. Omnisearch renvoie toujours la ressource dans les résultats de la recherche. Ce workflow permet de s’assurer que les ressources présentant les balises appropriées ne sont pas manquantes.
+   >* Lorsque vous recherchez `mountain biking`, Omnisearch renvoie toutes les ressources des résultats de la recherche dont les champs de métadonnées contiennent `mountain` et `biking`. (par exemple, `mountain` dans le champ `Title` et `biking` dans le champ `Description`). Les deux termes doivent être disponibles dans les champs de métadonnées pour s’afficher dans les résultats de la recherche. Cependant, Omnisearch renvoie la ressource dans les résultats de la recherche même si un seul des deux termes est disponible dans le champ de métadonnées Balises intelligentes. Supposons, par exemple, qu’une ressource ait `mountain` comme balise active, mais qu’il manque `biking` dans tout autre champ de métadonnées. Recherchez ensuite `mountain biking`. Omnisearch renvoie toujours la ressource dans les résultats de la recherche. Ce workflow permet de s’assurer que les ressources présentant les balises appropriées ne sont pas manquantes.
 
-1. Faites votre choix parmi les suggestions associées qui s’affichent dans la liste déroulante pour accéder rapidement aux ressources appropriées.
+1. Select à partir des suggestions associées qui apparaissent dans la liste déroulante pour accéder rapidement aux ressources appropriées.
 
    ![](assets/assets-search-result.png)
 
    *Recherche de ressources à l’aide de l’omni-recherche*
 
-Pour en savoir plus sur le comportement de la recherche avec les ressources balisées intelligentes, accédez à [comprendre les résultats et le comportement de la recherche](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/assets/using/search-assets).
+Pour en savoir plus sur le comportement de recherche avec les ressources balisées intelligentes, accédez à [comprendre les résultats et le comportement de recherche](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/assets/using/search-assets).
 
 ## Recherche à l’aide des facettes du panneau Filtres {#search-using-facets-in-filters-panel}
 
@@ -76,8 +76,8 @@ Par exemple, si vous recherchez une image, vous pouvez choisir si vous souhaitez
 
 ![Panneau Filtres dans Brand Portal](assets/file-type-search.png "Panneau Filtres dans Brand Portal")
 
-Le panneau **[!UICONTROL Filtres]** comprend quelques facettes standard, telles que- **[!UICONTROL Navigateur de chemin d’accès]**, **[!UICONTROL Type de fichier]**, **[!UICONTROL Taille de fichier]**, **[!UICONTROL Statut]** et **[!UICONTROL Orientation]**.
-Cependant, vous pouvez [ajouter des facettes de recherche personnalisées](../using/brand-portal-search-facets.md) ou supprimer des facettes spécifiques du panneau **[!UICONTROL Filtres]**. Modifiez simplement les prédicats dans le formulaire de recherche sous-jacent. Consultez la liste des [prédicats de recherche disponibles et utilisables sur Brand Portal](../using/brand-portal-search-facets.md#list-of-search-predicates).
+Le panneau **[!UICONTROL Filtres]** comprend quelques facettes standard, telles que- **[!UICONTROL Explorateur de chemins d’accès]**, **[!UICONTROL Type de fichier]**, **[!UICONTROL Taille de fichier]**, **[!UICONTROL État]** et **[!UICONTROL Orientation]**.
+Cependant, vous pouvez [ajouter des facettes de recherche personnalisées](../using/brand-portal-search-facets.md) ou en supprimer certaines du panneau **[!UICONTROL Filtres]**. Modifiez simplement les prédicats dans le formulaire de recherche sous-jacent. Consultez la liste des [prédicats de recherche disponibles et utilisables sur Brand Portal](../using/brand-portal-search-facets.md#list-of-search-predicates).
 
 Pour appliquer des filtres à votre recherche avec les [facettes de recherche](../using/brand-portal-search-facets.md) disponibles :
 
@@ -88,11 +88,11 @@ Pour appliquer des filtres à votre recherche avec les [facettes de recherche](.
 1. Dans le panneau **[!UICONTROL Filtres]** à gauche, sélectionnez les options adéquates pour appliquer les filtres correspondants.
 Par exemple, utilisez les filtres standard suivants :
 
-   * **[!UICONTROL Explorateur de chemins d’accès]** pour rechercher des ressources dans un répertoire donné. Le chemin de recherche par défaut du prédicat pour l’explorateur de chemins d’accès est `/content/dam/mac/<tenant-id>/`. Il peut être configuré en modifiant le formulaire de recherche par défaut.
+   * **[!UICONTROL Explorateur de chemins d’accès]** pour rechercher des ressources dans un répertoire donné. Le chemin de recherche par défaut du prédicat pour l’explorateur de chemins d’accès est `/content/dam/mac/<tenant-id>/`, qui peut être configuré en modifiant le formulaire de recherche par défaut.
 
    >[!NOTE]
    >
-   >Pour les utilisateurs et utilisatrices ne disposant pas de droits d’administration, le [!UICONTROL navigateur de chemins d’accès] du panneau [!UICONTROL Filtre] affiche uniquement la structure de contenu des dossiers (et de leurs dossiers ancêtres) partagés avec eux.\
+   >Pour les utilisateurs non-administrateurs, l’[!UICONTROL Explorateur de chemins d’accès] dans le panneau [!UICONTROL Filtre] affiche uniquement la structure de contenu des dossiers (et de leurs dossiers ancêtres) partagés avec eux.\
    >Pour les utilisateurs administrateurs, l’Explorateur de chemins d’accès permet d’accéder à n’importe quel dossier de Brand Portal.
 
    * **[!UICONTROL Type de fichier]** pour spécifier le type (image, document, fichier multimédia, archive) du fichier de ressource que vous recherchez. En outre, vous pouvez réduire la portée de votre recherche. Par exemple, spécifiez le type MIME (TIFF, Bitmap, Images GIMP) de l’image ou le format (PDF ou MS® Word) des documents.
@@ -105,12 +105,12 @@ Par exemple, utilisez les filtres standard suivants :
 
    Vous pouvez utiliser des [facettes de recherche personnalisées](../using/brand-portal-search-facets.md) dans le panneau Filtres en modifiant le formulaire de recherche sous-jacent.
 
-   * Le **[!UICONTROL Prédicat de propriété]** s’il est utilisé dans le formulaire de recherche, vous permet de rechercher des ressources correspondant à une propriété de métadonnées à laquelle le prédicat est mappé.\
+   * **[!UICONTROL Le prédicat de propriété]**, s’il est utilisé dans le formulaire de recherche, vous permet de rechercher des ressources correspondant à une propriété de métadonnées à laquelle le prédicat est mappé.\
      Par exemple, si l’attribut Propriété est mappé sur `jcr:content/metadata/dc:title`, vous pouvez rechercher des fichiers en fonction de leur titre.\
      [!UICONTROL Prédicat de propriété] prend en charge les recherches de texte pour les éléments suivants :
 
      **Expressions partielles**
-     Pour permettre la recherche de ressources à l’aide d’expressions partielles dans le prédicat de propriété, cochez la case **[!UICONTROL Recherche partielle]** dans le formulaire de recherche. Cette méthode vous permet de rechercher les ressources souhaitées même si vous ne spécifiez pas les mots ou expressions exacts utilisés dans les métadonnées de la ressource.
+     Pour autoriser la recherche de ressources à l’aide d’expressions partielles dans le prédicat de propriété, cochez la case **[!UICONTROL Recherche partielle]** dans le formulaire de recherche. Cette méthode vous permet de rechercher les ressources souhaitées même si vous ne spécifiez pas les mots ou expressions exacts utilisés dans les métadonnées de la ressource.
 
      >[!NOTE]
      >
@@ -121,8 +121,8 @@ Par exemple, utilisez les filtres standard suivants :
      >* `jcr:content/metadata/dc:format`
 
      Vous pouvez :
-     * Spécifiez un mot apparaissant dans l’expression recherchée dans la facette du panneau Filtres. Par exemple, si vous recherchez le terme **climb** (et que le prédicat de propriété est mappé à la propriété `dc:title`), toutes les ressources contenant le mot **climb** dans leur titre sont renvoyées.
-     * Spécifiez une partie du mot apparaissant dans l’expression recherchée, ainsi qu’un caractère générique (&#42;) pour remplir les trous.
+     * Spécifiez un mot apparaissant dans l’expression recherchée dans la facette du panneau Filtres. Par exemple, si vous recherchez le terme **climb** (et que le prédicat de propriété est mappé à la propriété `dc:title`), toutes les ressources contenant le mot **climb** dans l’expression de leur titre sont renvoyées.
+     * Spécifiez une partie du mot apparaissant dans l&#39;expression recherchée, ainsi qu&#39;un caractère générique (&#42;) pour remplir les trous.
        Par exemple, la recherche de :
        * **climb&#42;** renvoie toutes les ressources ayant des mots commençant par les caractères « climb » dans leur titre.
        * **&#42;climb** renvoie toutes les ressources ayant des mots se terminant par « climb » dans leur titre.
@@ -151,7 +151,7 @@ Vous pouvez enregistrer les paramètres de recherche sous la forme d’une colle
 
 Pour enregistrer les paramètres de recherche comme collecte dynamique :
 
-1. Cliquez sur **[!UICONTROL Enregistrer la collection dynamique]** et attribuez un nom à la collection dynamique.
+1. Cliquez sur **[!UICONTROL Enregistrer la collection dynamique]** et indiquez un nom pour la collection dynamique.
 
    Pour rendre la collection dynamique accessible à tous les utilisateurs, cochez la case **[!UICONTROL Public]**. Un message confirme que la collecte dynamique a été créée et ajoutée à la liste de vos recherches enregistrées.
 
